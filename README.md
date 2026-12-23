@@ -1,5 +1,9 @@
 # Correcting Antarctic Ocean Carbon Estimates with PyTorch
 
+> **Model credit and scope**
+>
+> A preliminary PyTorch side project testing whether neural networks can reduce bias in dissolved inorganic carbon estimates from ABS-Darwin, a 3-km MITgcm-Darwin ocean–ice–biogeochemistry model of the Amundsen and Bellingshausen Seas developed by the Nakayama Lab at Dartmouth College under Prof. Yoshihiro Nakayama. The results are exploratory and do not constitute an official model update.
+
 **Can a 241-parameter neural network improve dissolved inorganic carbon estimates at Antarctic stations it has never seen?**
 
 [![Notebook](https://img.shields.io/badge/Notebook-Run_the_lesson-1f6feb)](DIC_lab.ipynb)
@@ -80,8 +84,8 @@ The network restored epoch 137 after 80 further epochs without improvement. Clic
 Use Python 3.12. In a terminal at the project root on macOS or Linux, run
 
 ```bash
-git clone https://github.com/AshfaqAhmed-40/antarctic-dic-pytorch.git
-cd antarctic-dic-pytorch
+git clone https://github.com/AshfaqAhmed-40/antarctic-ocean-carbon-pytorch.git
+cd antarctic-ocean-carbon-pytorch
 python3.12 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
@@ -115,7 +119,7 @@ Ten accepted model windows had February or March midpoints in 1992–1996. Obser
 
 ## Citation
 
-> Ahmed, A. *Correcting Antarctic Ocean Carbon Estimates with PyTorch*. [Educational software and notebook](https://github.com/AshfaqAhmed-40/antarctic-dic-pytorch).
+> Ahmed, A. *Correcting Antarctic Ocean Carbon Estimates with PyTorch*. [Educational software and notebook](https://github.com/AshfaqAhmed-40/antarctic-ocean-carbon-pytorch).
 
 ## Acknowledgments and licenses
 
