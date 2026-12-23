@@ -1,0 +1,4 @@
+split,rows,stations,columns
+Test,272,19,18
+Train,894,59,56
+Validation,191,14,14

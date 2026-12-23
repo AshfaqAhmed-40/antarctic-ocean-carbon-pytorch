@@ -1,0 +1,14 @@
+private/
+.venv/
+.cpu/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+*.mat
+*.data
+*.meta
+*.pt
+*.log
+START_HERE.html
+Real_lab.ipynb
+*.zip
