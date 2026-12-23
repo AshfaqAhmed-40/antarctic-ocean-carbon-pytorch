@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this educational software if you use it."
+title: "Correcting Antarctic Ocean Carbon Estimates with PyTorch"
+authors:
+  - family-names: Ahmed
+    given-names: Ashfaq
+    orcid: "https://orcid.org/0009-0003-0561-0916"
+repository-code: "https://github.com/AshfaqAhmed-40/antarctic-dic-pytorch"
+license: MIT
